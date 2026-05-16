@@ -5,7 +5,11 @@ import { serviceFilterEpisodes } from "../services/filter-episodes-service";
 import { ContentType } from "../utils/content-type";
 import { PodcastTransferModel } from "../models/Podcast-Transfer-Model";
 
-const defaultContent = { "Content-Type": ContentType.JSON };
+const defaultContent = {
+  "Content-Type": ContentType.JSON,
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, OPTIONS",
+};
 
 export const getListEpisodes = async (
   req: IncomingMessage,

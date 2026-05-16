@@ -1,26 +1,56 @@
 [
   {
-    "podcastName": "flow",
+    "podcastName": "Flow Podcast",
     "episode": "CBUM - Flow #319",
     "videoId": "pQSuQmUfS30",
-    "categories": ["saúde", "esporte", "bodybuilder"]
+    "categories": ["Saúde", "Esporte", "Bodybuilder"]
   },
   {
-    "podcastName": "flow",
+    "podcastName": "Flow Podcast",
     "episode": "RUBENS BARRICHELLO - Flow #339",
     "videoId": "4KDGTdiOV4I",
-    "categories": ["esporte", "corrida"]
+    "categories": ["Esporte", "Corrida"]
   },
   {
-    "podcastName": "flow",
-    "episode": "Felipão - Flow #339",
-    "videoId": "00000",
-    "categories": ["esporte", "programação"]
+    "podcastName": "Flow Podcast",
+    "episode": "RODRIGO GÓES + LEO STRONDA - Flow #497",
+    "videoId": "GoOhvEHtUH0",
+    "categories": ["Fitness", "Humor", "Lifestyle"]
   },
   {
-    "podcastName": "venus",
-    "episode": "Xuxa",
-    "videoId": "00000",
-    "categories": ["humor"]
+    "podcastName": "Podpah",
+    "episode": "MC KEVIN - Podpah #76",
+    "videoId": "iu34ZfpTKv4",
+    "categories": ["Música", "Funk", "Lifestyle"]
+  },
+  {
+    "podcastName": "Podpah",
+    "episode": "NEYMAR JR. & CRIS GUEDES - Podpah #883",
+    "videoId": "deEg15mEx6c",
+    "categories": ["Esportes", "Futebol", "Lifestyle"]
+  },
+  {
+    "podcastName": "Podpah",
+    "episode": "MANO BROWN - Podpah #351",
+    "videoId": "aahyLNH4PrE",
+    "categories": ["Rap", "Cultura", "História"]
+  },
+  {
+    "podcastName": "Inteligência Ltda.",
+    "episode": "LEANDRO KARNAL - Inteligência Ltda. Podcast #1016",
+    "videoId": "6wxV8gUTj74",
+    "categories": ["Filosofia", "Educação", "História"]
+  },
+  {
+    "podcastName": "Inteligência Ltda.",
+    "episode": "AUGUSTUS NICODEMUS - Inteligência Ltda. Podcast #676",
+    "videoId": "kFJDDLJ04UE",
+    "categories": ["Religião", "Teologia", "Filosofia"]
+  },
+  {
+    "podcastName": "Inteligência Ltda.",
+    "episode": "ESTOICISMO: CLÓVIS DE BARROS - Inteligência Ltda. Podcast #811",
+    "videoId": "1Hy8lCPrRvI",
+    "categories": ["Filosofia", "Ética", "Educação"]
   }
 ]
